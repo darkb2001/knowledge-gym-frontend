@@ -1,0 +1,354 @@
+{
+  "collectedAt": "2026-10-21T13:35:35.919Z",
+  "source": "https://www.forumflashstudy.com",
+  "publicVocabularyTopics": [
+    {
+      "number": 1,
+      "title": "Education & Learning",
+      "sourceUrl": "https://www.forumflashstudy.com",
+      "access": "Public topic title; full cards require login"
+    },
+    {
+      "number": 2,
+      "title": "Environment & Climate",
+      "sourceUrl": "https://www.forumflashstudy.com",
+      "access": "Public topic title; full cards require login"
+    },
+    {
+      "number": 3,
+      "title": "Technology & Digital Life",
+      "sourceUrl": "https://www.forumflashstudy.com",
+      "access": "Public topic title; full cards require login"
+    },
+    {
+      "number": 4,
+      "title": "Health & Well-being",
+      "sourceUrl": "https://www.forumflashstudy.com",
+      "access": "Public topic title; full cards require login"
+    },
+    {
+      "number": 5,
+      "title": "Work & Employment",
+      "sourceUrl": "https://www.forumflashstudy.com",
+      "access": "Public topic title; full cards require login"
+    },
+    {
+      "number": 6,
+      "title": "Economy & Consumerism",
+      "sourceUrl": "https://www.forumflashstudy.com",
+      "access": "Public topic title; full cards require login"
+    },
+    {
+      "number": 7,
+      "title": "Cities & Urban Life",
+      "sourceUrl": "https://www.forumflashstudy.com",
+      "access": "Public topic title; full cards require login"
+    },
+    {
+      "number": 8,
+      "title": "Transport & Mobility",
+      "sourceUrl": "https://www.forumflashstudy.com",
+      "access": "Public topic title; full cards require login"
+    },
+    {
+      "number": 9,
+      "title": "Crime & Justice",
+      "sourceUrl": "https://www.forumflashstudy.com",
+      "access": "Public topic title; full cards require login"
+    },
+    {
+      "number": 10,
+      "title": "Government & Policy",
+      "sourceUrl": "https://www.forumflashstudy.com",
+      "access": "Public topic title; full cards require login"
+    },
+    {
+      "number": 11,
+      "title": "Media & Advertising",
+      "sourceUrl": "https://www.forumflashstudy.com",
+      "access": "Public topic title; full cards require login"
+    },
+    {
+      "number": 12,
+      "title": "Culture & Heritage",
+      "sourceUrl": "https://www.forumflashstudy.com",
+      "access": "Public topic title; full cards require login"
+    },
+    {
+      "number": 13,
+      "title": "Globalisation & Trade",
+      "sourceUrl": "https://www.forumflashstudy.com",
+      "access": "Public topic title; full cards require login"
+    },
+    {
+      "number": 14,
+      "title": "Science & Research",
+      "sourceUrl": "https://www.forumflashstudy.com",
+      "access": "Public topic title; full cards require login"
+    },
+    {
+      "number": 15,
+      "title": "Family & Children",
+      "sourceUrl": "https://www.forumflashstudy.com",
+      "access": "Public topic title; full cards require login"
+    },
+    {
+      "number": 16,
+      "title": "Food & Agriculture",
+      "sourceUrl": "https://www.forumflashstudy.com",
+      "access": "Public topic title; full cards require login"
+    },
+    {
+      "number": 17,
+      "title": "Tourism & Travel",
+      "sourceUrl": "https://www.forumflashstudy.com",
+      "access": "Public topic title; full cards require login"
+    },
+    {
+      "number": 18,
+      "title": "Housing & Communities",
+      "sourceUrl": "https://www.forumflashstudy.com",
+      "access": "Public topic title; full cards require login"
+    },
+    {
+      "number": 19,
+      "title": "Energy & Resources",
+      "sourceUrl": "https://www.forumflashstudy.com",
+      "access": "Public topic title; full cards require login"
+    },
+    {
+      "number": 20,
+      "title": "Equality & Social Change",
+      "sourceUrl": "https://www.forumflashstudy.com",
+      "access": "Public topic title; full cards require login"
+    },
+    {
+      "number": 21,
+      "title": "Language & Communication",
+      "sourceUrl": "https://www.forumflashstudy.com",
+      "access": "Public topic title; full cards require login"
+    },
+    {
+      "number": 22,
+      "title": "Population & Migration",
+      "sourceUrl": "https://www.forumflashstudy.com",
+      "access": "Public topic title; full cards require login"
+    },
+    {
+      "number": 23,
+      "title": "Sport & Active Lifestyles",
+      "sourceUrl": "https://www.forumflashstudy.com",
+      "access": "Public topic title; full cards require login"
+    },
+    {
+      "number": 24,
+      "title": "Oceans & Water",
+      "sourceUrl": "https://www.forumflashstudy.com",
+      "access": "Public topic title; full cards require login"
+    },
+    {
+      "number": 25,
+      "title": "Personal Finance & Household Life",
+      "sourceUrl": "https://www.forumflashstudy.com",
+      "access": "Public topic title; full cards require login"
+    }
+  ],
+  "robots": "User-Agent: *\nAllow: /",
+  "scope": "Anonymous rendered public UI only. No lesson bank, audio, login-only data or hidden API extraction.",
+  "redistributionLicense": "Not established; do not republish source lessons.",
+  "advertisedCounts": {
+    "grammarLessons": 101,
+    "vocabularyTopics": 25,
+    "vocabularyLessons": 250,
+    "vocabularyEntries": 5000
+  },
+  "countsStatus": "Homepage claims, not independently verified catalog totals",
+  "views": [
+    {
+      "name": "home",
+      "url": "https://www.forumflashstudy.com/",
+      "title": "ForumFlash — Lộ trình học",
+      "headings": [
+        "Học theo từng chặng, nhớ theo từng bài.",
+        "Hạt giống",
+        "Chọn nội dung học",
+        "Ngữ pháp theo bậc CEFR",
+        "Từ vựng theo chủ đề"
+      ],
+      "controls": [
+        "FrumFlash.TỪ THE FORUM CENTER",
+        "Trang chủ",
+        "Lộ trình",
+        "Đăng nhập",
+        "Đăng ký",
+        "Học ngữ pháp →",
+        "Học từ vựng",
+        "A1BÀI HỌC TIẾP THEOLộ trình ngữ pháp→To be & subject pronouns01ĐANG HỌCHọc kiến thức02TIẾP THEOKiểm tra0/101 bài đã hoàn thành",
+        "A1 → C2Chủ ngữSheS+Động từlearnsV+Bổ ngữEnglishONgữ pháp theo bậc CEFR101 bài ngữ pháp xếp theo sáu bậc A1 đến C2, từ cấu trúc câu cơ bản đến cách diễn đạt học thuật.0/101 bài đã hoàn thành →",
+        "25 CHỦ ĐỀNgữ cảnhlearn by doing“...”NghĩahọcĐộng từlearn/lɜːn/Từ vựng theo chủ đề5.000 mục từ, cụm từ và thành ngữ được chia thành 25 chủ đề và 250 bài học.0/250 bài đã hoàn thành →",
+        "Hỗ trợ/Góp ý"
+      ],
+      "publicLinks": [],
+      "accessNotice": [
+        "Đăng nhập",
+        "0/101 bài đã hoàn thành",
+        "101 bài ngữ pháp xếp theo sáu bậc A1 đến C2, từ cấu trúc câu cơ bản đến cách diễn đạt học thuật.",
+        "0/101 bài đã hoàn thành →",
+        "25 CHỦ ĐỀ",
+        "Từ vựng theo chủ đề",
+        "5.000 mục từ, cụm từ và thành ngữ được chia thành 25 chủ đề và 250 bài học.",
+        "0/250 bài đã hoàn thành →"
+      ]
+    },
+    {
+      "name": "public-roadmap",
+      "url": "https://www.forumflashstudy.com/",
+      "title": "ForumFlash — Lộ trình học",
+      "headings": [
+        "Ngữ pháp A1",
+        "Kiểm tra kiến thức A1"
+      ],
+      "controls": [
+        "FrumFlash.TỪ THE FORUM CENTER",
+        "Trang chủ",
+        "Lộ trình",
+        "Đăng nhập",
+        "Đăng ký",
+        "Ngữ pháp",
+        "Từ vựng",
+        "A1Trình độ căn bản0/19 bài đã hoàn thành→",
+        "A2Trình độ sơ cấp0/16 bài đã hoàn thànhKHÓA",
+        "B1Trình độ trung cấp0/21 bài đã hoàn thànhKHÓA",
+        "B2Trình độ trung cao cấp0/16 bài đã hoàn thànhKHÓA",
+        "C1Trình độ cao cấp0/21 bài đã hoàn thànhKHÓA",
+        "C2Trình độ thành thạo0/8 bài đã hoàn thànhKHÓA",
+        "Làm bài vượt cấp→",
+        "01HỌC",
+        "Từ loạiTo be & subject pronounsXem thông tin bài học →",
+        "02KHÓA",
+        "Từ loạiObject pronounsHoàn thành chặng trước để mở",
+        "03KHÓA",
+        "Từ loạiNouns & pluralsHoàn thành chặng trước để mở",
+        "04KHÓA",
+        "Từ loạiCountable & uncountable nounsHoàn thành chặng trước để mở",
+        "05KHÓA",
+        "Từ loạiPossessivesHoàn thành chặng trước để mở",
+        "06KHÓA",
+        "Từ loạiThis, that, these, thoseHoàn thành chặng trước để mở",
+        "07KHÓA",
+        "Mạo từA, an & theHoàn thành chặng trước để mở",
+        "08KHÓA",
+        "Lượng từSome, any, much & manyHoàn thành chặng trước để mở",
+        "09KHÓA",
+        "Từ loạiAdjectives & adverbsHoàn thành chặng trước để mở",
+        "10KHÓA",
+        "Từ loạiAdverbs of frequencyHoàn thành chặng trước để mở",
+        "11KHÓA",
+        "Giới từPrepositions of time & placeHoàn thành chặng trước để mở",
+        "12KHÓA",
+        "ThìPresent simpleHoàn thành chặng trước để mở",
+        "13KHÓA",
+        "Dạng thức động từLike, love & hate + V-ingHoàn thành chặng trước để mở",
+        "14KHÓA",
+        "ThìPresent continuousHoàn thành chặng trước để mở",
+        "15KHÓA",
+        "Cấu trúc câuBasic word orderHoàn thành chặng trước để mở",
+        "16KHÓA",
+        "Cấu trúc câuNegatives & questionsHoàn thành chặng trước để mở",
+        "17KHÓA",
+        "Cấu trúc câuWh- questionsHoàn thành chặng trước để mở",
+        "18KHÓA",
+        "Cấu trúc câuThere is / There areHoàn thành chặng trước để mở",
+        "19KHÓA",
+        "Động từ khuyết thiếuCan, could & imperativesHoàn thành chặng trước để mở",
+        "Hỗ trợ/Góp ý"
+      ],
+      "publicLinks": [],
+      "accessNotice": [
+        "Đăng nhập"
+      ]
+    },
+    {
+      "name": "public-vocabulary-roadmap",
+      "url": "https://www.forumflashstudy.com/",
+      "title": "ForumFlash — Lộ trình học",
+      "headings": [
+        "Education & Learning"
+      ],
+      "controls": [
+        "FrumFlash.TỪ THE FORUM CENTER",
+        "Trang chủ",
+        "Lộ trình",
+        "Đăng nhập",
+        "Đăng ký",
+        "Ngữ pháp",
+        "Từ vựng",
+        "01Education & Learning0/10 bài đã hoàn thành · 0%→",
+        "02Environment & Climate0/10 bài đã hoàn thành · 0%02",
+        "03Technology & Digital Life0/10 bài đã hoàn thành · 0%03",
+        "04Health & Well-being0/10 bài đã hoàn thành · 0%04",
+        "05Work & Employment0/10 bài đã hoàn thành · 0%05",
+        "06Economy & Consumerism0/10 bài đã hoàn thành · 0%06",
+        "07Cities & Urban Life0/10 bài đã hoàn thành · 0%07",
+        "08Transport & Mobility0/10 bài đã hoàn thành · 0%08",
+        "09Crime & Justice0/10 bài đã hoàn thành · 0%09",
+        "10Government & Policy0/10 bài đã hoàn thành · 0%10",
+        "11Media & Advertising0/10 bài đã hoàn thành · 0%11",
+        "12Culture & Heritage0/10 bài đã hoàn thành · 0%12",
+        "13Globalisation & Trade0/10 bài đã hoàn thành · 0%13",
+        "14Science & Research0/10 bài đã hoàn thành · 0%14",
+        "15Family & Children0/10 bài đã hoàn thành · 0%15",
+        "16Food & Agriculture0/10 bài đã hoàn thành · 0%16",
+        "17Tourism & Travel0/10 bài đã hoàn thành · 0%17",
+        "18Housing & Communities0/10 bài đã hoàn thành · 0%18",
+        "19Energy & Resources0/10 bài đã hoàn thành · 0%19",
+        "20Equality & Social Change0/10 bài đã hoàn thành · 0%20",
+        "21Language & Communication0/10 bài đã hoàn thành · 0%21",
+        "22Population & Migration0/10 bài đã hoàn thành · 0%22",
+        "23Sport & Active Lifestyles0/10 bài đã hoàn thành · 0%23",
+        "24Oceans & Water0/10 bài đã hoàn thành · 0%24",
+        "25Personal Finance & Household Life0/10 bài đã hoàn thành · 0%25",
+        "Đăng nhập để xem 200 thẻ →",
+        "01HỌC",
+        "10 mục từ · 200 mục từ/chủ đềBài từ vựng 01Học bằng thẻ lật, sau đó kiểm tra mức độ ghi nhớ.Xem thông tin bài học →",
+        "02KHÓA",
+        "12 mục từ · 200 mục từ/chủ đềBài từ vựng 02Học bằng thẻ lật, sau đó kiểm tra mức độ ghi nhớ.Hoàn thành chặng trước để mở",
+        "03KHÓA",
+        "14 mục từ · 200 mục từ/chủ đềBài từ vựng 03Học bằng thẻ lật, sau đó kiểm tra mức độ ghi nhớ.Hoàn thành chặng trước để mở",
+        "04KHÓA",
+        "16 mục từ · 200 mục từ/chủ đềBài từ vựng 04Học bằng thẻ lật, sau đó kiểm tra mức độ ghi nhớ.Hoàn thành chặng trước để mở",
+        "05KHÓA",
+        "18 mục từ · 200 mục từ/chủ đềBài từ vựng 05Học bằng thẻ lật, sau đó kiểm tra mức độ ghi nhớ.Hoàn thành chặng trước để mở",
+        "06KHÓA",
+        "20 mục từ · 200 mục từ/chủ đềBài từ vựng 06Học bằng thẻ lật, sau đó kiểm tra mức độ ghi nhớ.Hoàn thành chặng trước để mở",
+        "07KHÓA",
+        "22 mục từ · 200 mục từ/chủ đềBài từ vựng 07Học bằng thẻ lật, sau đó kiểm tra mức độ ghi nhớ.Hoàn thành chặng trước để mở",
+        "08KHÓA",
+        "24 mục từ · 200 mục từ/chủ đềBài từ vựng 08Học bằng thẻ lật, sau đó kiểm tra mức độ ghi nhớ.Hoàn thành chặng trước để mở",
+        "09KHÓA",
+        "28 mục từ · 200 mục từ/chủ đềBài từ vựng 09Học bằng thẻ lật, sau đó kiểm tra mức độ ghi nhớ.Hoàn thành chặng trước để mở",
+        "10KHÓA",
+        "36 mục từ · 200 mục từ/chủ đềBài từ vựng 10Học bằng thẻ lật, sau đó kiểm tra mức độ ghi nhớ.Hoàn thành chặng trước để mở",
+        "Hỗ trợ/Góp ý"
+      ],
+      "publicLinks": [],
+      "accessNotice": [
+        "Đăng nhập",
+        "Chọn chủ đề",
+        "25 chủ đề · 5.000 mục từ",
+        "CHỦ ĐỀ 01",
+        "Đăng nhập để xem 200 thẻ",
+        "10 MỤC TỪ · 200 MỤC TỪ/CHỦ ĐỀ",
+        "12 MỤC TỪ · 200 MỤC TỪ/CHỦ ĐỀ",
+        "14 MỤC TỪ · 200 MỤC TỪ/CHỦ ĐỀ",
+        "16 MỤC TỪ · 200 MỤC TỪ/CHỦ ĐỀ",
+        "18 MỤC TỪ · 200 MỤC TỪ/CHỦ ĐỀ",
+        "20 MỤC TỪ · 200 MỤC TỪ/CHỦ ĐỀ",
+        "22 MỤC TỪ · 200 MỤC TỪ/CHỦ ĐỀ",
+        "24 MỤC TỪ · 200 MỤC TỪ/CHỦ ĐỀ",
+        "28 MỤC TỪ · 200 MỤC TỪ/CHỦ ĐỀ",
+        "36 MỤC TỪ · 200 MỤC TỪ/CHỦ ĐỀ"
+      ]
+    }
+  ]
+}

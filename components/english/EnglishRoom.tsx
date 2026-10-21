@@ -6,6 +6,7 @@ import { useLocale } from "@/components/locale";
 import { ApiError } from "@/lib/api-client";
 import { ENGLISH_SKILLS, countEnglishWords, formatPracticeTime, getEnglishAttempt, listEnglishExercises, listEnglishHistory, saveEnglishAttempt, startEnglishPractice, type EnglishAttempt, type EnglishExercise, type EnglishHistory, type EnglishSkill } from "@/lib/english";
 import { SpeakingRecorder } from "./SpeakingRecorder";
+import { IeltsFoundation, type IeltsProgress } from "./IeltsFoundation";
 import { ReferenceResponse } from "./ReferenceResponse";
 import { ListeningPlayer } from "./ListeningPlayer";
 import { ListeningTranscript } from "./ListeningTranscript";
@@ -29,7 +30,8 @@ export function EnglishRoom() {
   const [skill, setSkill] = useState<EnglishSkill>("LISTENING");
   const [active, setActive] = useState<EnglishAttempt | null>(null);
   const [workspaceKey, setWorkspaceKey] = useState(0);
-  const [library, setLibrary] = useState(false);
+  const [space, setSpace] = useState<"practice" | "vocabulary" | "ielts">("practice");
+  const [ieltsProgress, setIeltsProgress] = useState<IeltsProgress>({ completed: [], review: [] });
   const [track, setTrack] = useState<EnglishTrack>("VSTEP");
   const vocabulary = useVocabularySession();
   const [loading, setLoading] = useState(true);
@@ -42,6 +44,7 @@ export function EnglishRoom() {
   useEffect(() => {
     let cancelled = false;
     const requestedTrack = readEnglishTrack(window.location.search);
+    if (new URLSearchParams(window.location.search).get("space") === "ielts") setSpace("ielts");
     setLoading(true); setError(""); setTrack(requestedTrack);
     void (async () => {
       try {
@@ -90,12 +93,12 @@ export function EnglishRoom() {
   return <div className="space-y-5 sm:space-y-8">
     <header className="max-w-3xl space-y-4">
       <h1 className="text-3xl font-semibold leading-tight tracking-tight text-strong sm:text-4xl">English Studio<span className="text-accent">.</span></h1>
-      <p className={`max-w-2xl text-lg leading-relaxed text-body ${library ? "hidden sm:block" : ""}`}>{c("Nghe rõ hơn. Nhớ theo ngữ cảnh. Tự tin dùng tiếng Anh từng ngày.", "Listen clearly. Remember in context. Make English part of your day.")}</p>
+      <p className={`max-w-2xl text-lg leading-relaxed text-body ${space === "vocabulary" ? "hidden sm:block" : ""}`}>{c("Nghe rõ hơn. Nhớ theo ngữ cảnh. Tự tin dùng tiếng Anh từng ngày.", "Listen clearly. Remember in context. Make English part of your day.")}</p>
     </header>
     <div className="flex flex-wrap gap-x-6 gap-y-2 border-b border-line" role="group" aria-label={c("Không gian luyện tiếng Anh", "English practice space")}>
-      {[{ value: false, vi: "Bài luyện 4 kỹ năng", en: "Four-skill practice" }, { value: true, vi: "Từ vựng theo chủ đề", en: "Topic vocabulary" }].map(item => <button type="button" key={String(item.value)} disabled={busy || workspaceBusy} aria-pressed={library === item.value} onClick={() => { if (library === item.value || !canLeave()) return; setActive(null); setDirty(false); setLibrary(item.value); window.history.replaceState(null, "", englishPracticeHref(track)); }} className={`min-h-12 border-b-2 pb-3 text-base font-semibold transition-colors disabled:opacity-50 ${library === item.value ? "border-accent text-accent" : "border-transparent text-subtle hover:text-strong"}`}>{locale === "vi" ? item.vi : item.en}</button>)}
+      {([{ value: "ielts", vi: "Nền tảng IELTS", en: "IELTS foundations" }, { value: "practice", vi: "Bài luyện 4 kỹ năng", en: "Four-skill practice" }, { value: "vocabulary", vi: "Từ vựng theo chủ đề", en: "Topic vocabulary" }] as const).map(item => <button type="button" key={item.value} disabled={busy || workspaceBusy} aria-pressed={space === item.value} onClick={() => { if (space === item.value || !canLeave()) return; setActive(null); setDirty(false); setSpace(item.value); const url = new URL(englishPracticeHref(track), window.location.origin); if (item.value === "ielts") url.searchParams.set("space", "ielts"); window.history.replaceState(null, "", url.pathname + url.search); }} className={`min-h-12 border-b-2 pb-3 text-base font-semibold transition-colors disabled:opacity-50 ${space === item.value ? "border-accent text-accent" : "border-transparent text-subtle hover:text-strong"}`}>{locale === "vi" ? item.vi : item.en}</button>)}
     </div>
-    {library ? <VocabularyStudio key={vocabulary.owner ?? "memory"} session={vocabulary.session} onSession={vocabulary.update} storageAvailable={vocabulary.storageAvailable} onDirty={setDirty} /> : <>
+    {space === "ielts" ? <IeltsFoundation progress={ieltsProgress} onProgress={setIeltsProgress} onDirty={setDirty} /> : space === "vocabulary" ? <VocabularyStudio key={vocabulary.owner ?? "memory"} session={vocabulary.session} onSession={vocabulary.update} storageAvailable={vocabulary.storageAvailable} onDirty={setDirty} /> : <>
     <ExamPreparationGuide track={track} disabled={busy || workspaceBusy} onChange={next => { if (next !== track && canLeave()) { setActive(null); setDirty(false); setTrack(next); window.history.replaceState(null, "", englishPracticeHref(next)); } }} />
     {track === "VSTEP" && <details className="rounded-xl border border-line bg-surface p-4 text-sm leading-relaxed text-subtle"><summary className="cursor-pointer font-medium text-body">{c("Luyện theo cấu trúc VSTEP, không phải đề thi chính thức", "VSTEP-format practice, not official examination papers")}</summary><p className="mt-3">{c("Kho bài tự biên soạn gồm khởi động ngắn, luyện từng nhiệm vụ và bộ Nghe/Đọc đủ số phần, số câu theo định dạng. Không phải đề chính thức, bài đánh giá đã hiệu chuẩn hoặc một kỳ thi thử 4 kỹ năng đầy đủ. Chế độ học cho phép nghe lại. Nghe/Đọc hiển thị số câu đúng; Nói/Viết có mẫu sau nộp để tự đối chiếu, không quy đổi điểm chứng chỉ.", "Original material includes short warm-ups, individual tasks and Listening/Reading sets with the format’s full section and question counts. Not official papers, a calibrated assessment or a complete four-skill mock examination. Learning mode permits replay. Listening/Reading show raw correct counts; Speaking/Writing reveal models after submission for self-review, not certificate scores.")}</p><a href="https://vstep.vnu.edu.vn/test-format/" target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex min-h-11 items-center gap-2 font-medium text-accent underline underline-offset-4">{c("Xem cấu trúc VSTEP", "View the VSTEP format")}<ArrowRightIcon size={18} aria-hidden /></a></details>}
     <div className="grid grid-cols-2 gap-2 sm:grid-cols-4" aria-label={c("Chọn kỹ năng", "Choose a skill")}>

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "bank": "ielts-foundation.json",
+  "authorship": "Original practice material authored for Knowledge Gym; not extracted from ForumFlash lessons.",
+  "counts": { "lessons": 12, "vocabularyLessons": 6, "grammarLessons": 6, "vocabularyEntries": 48, "generatedVocabularyQuestions": 48, "authoredGrammarQuestions": 24 },
+  "reference": {
+    "url": "https://www.forumflashstudy.com/",
+    "purpose": "Public catalogue inventory and pathway UX research only",
+    "inventory": "docs/research/forumflash-public.json",
+    "redistributionPermission": "Not established",
+    "importedLessonContent": false,
+    "importedAudio": false,
+    "authenticatedAccess": false
+  },
+  "limitations": [
+    "Language foundations, not full IELTS examination papers.",
+    "Content difficulty ranges are editorial guidance, not calibrated CEFR levels or IELTS bands.",
+    "No band prediction or automated writing/speaking assessment.",
+    "Frontend JSON content; no new backend curriculum or database import.",
+    "In-page progress only; reloading or leaving the English page resets it.",
+    "Human teacher review of the new material has not been performed."
+  ]
+}

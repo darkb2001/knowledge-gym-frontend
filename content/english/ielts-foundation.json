@@ -1,0 +1,170 @@
+[
+  {
+    "id": "ielts-education", "kind": "vocabulary", "title": {"vi": "Giáo dục & cách học", "en": "Education & learning"}, "level": "A2–B1", "minutes": 10,
+    "goal": {"vi": "Nói về việc học bằng cụm từ tự nhiên thay vì dịch từng chữ.", "en": "Discuss learning using natural phrases rather than word-for-word translation."},
+    "rule": {"vi": "Học cả cụm từ và giới từ đi kèm. Sau mỗi ví dụ, thay thông tin bằng trải nghiệm của bạn.", "en": "Learn the phrase and its preposition together. Adapt each example to your own experience."},
+    "examples": ["I prefer hands-on learning because I remember practical tasks more easily."],
+    "words": [
+      {"term":"hands-on learning","meaning":"học qua thực hành","example":"The workshop offers hands-on learning through simple experiments.","note":"Use hands-on before a noun: hands-on experience."},
+      {"term":"tuition fees","meaning":"học phí","example":"Higher tuition fees may discourage some students from attending university.","note":"Fees is usually plural when discussing the cost of education."},
+      {"term":"academic performance","meaning":"kết quả học tập","example":"Regular feedback can improve students' academic performance.","note":"Use improve or affect academic performance."},
+      {"term":"lifelong learning","meaning":"học tập suốt đời","example":"Libraries support lifelong learning for people of all ages.","note":"Learning is uncountable in this phrase."},
+      {"term":"critical thinking","meaning":"tư duy phản biện","example":"Comparing two sources helps learners develop critical thinking.","note":"Develop critical thinking skills is a common collocation."},
+      {"term":"learning curve","meaning":"quá trình làm quen và học kỹ năng mới","example":"There was a steep learning curve when I first used the design software.","note":"A steep learning curve describes a demanding period of learning."},
+      {"term":"meet a deadline","meaning":"hoàn thành đúng hạn","example":"Our group divided the research tasks to meet the deadline.","note":"Meet, not catch, a deadline."},
+      {"term":"independent study","meaning":"tự học có chủ đích","example":"The course combines seminars with independent study.","note":"Independent study is generally uncountable."}
+    ], "questions": []
+  },
+  {
+    "id": "ielts-environment", "kind": "vocabulary", "title": {"vi": "Môi trường & năng lượng", "en": "Environment & energy"}, "level": "B1–B2", "minutes": 10,
+    "goal": {"vi": "Mô tả nguyên nhân, giải pháp môi trường bằng cụm từ chính xác.", "en": "Describe environmental causes and solutions with precise phrases."},
+    "rule": {"vi": "Phân biệt nguyên nhân và giải pháp. Không dùng những cụm mạnh như eliminate pollution khi ý bạn chỉ là giảm ô nhiễm.", "en": "Separate causes from solutions. Avoid strong claims such as eliminate pollution when you mean reduce it."},
+    "examples": ["Investing in public transport could reduce emissions, although the initial cost may be high."],
+    "words": [
+      {"term":"renewable energy","meaning":"năng lượng tái tạo","example":"The island generates electricity from renewable energy such as wind and sunlight.","note":"Energy is uncountable; say sources of renewable energy."},
+      {"term":"carbon footprint","meaning":"lượng phát thải carbon từ hoạt động","example":"Taking the train instead of flying can reduce a traveller's carbon footprint.","note":"Use reduce a carbon footprint."},
+      {"term":"habitat loss","meaning":"sự mất môi trường sống tự nhiên","example":"Habitat loss threatens many species as cities expand.","note":"Loss is a noun; lose is a verb."},
+      {"term":"single-use plastic","meaning":"nhựa dùng một lần","example":"The café replaced single-use plastic cups with reusable ones.","note":"Single-use is hyphenated before a noun."},
+      {"term":"conserve resources","meaning":"bảo tồn và tiết kiệm tài nguyên","example":"Repairing equipment helps conserve resources.","note":"Conserve means use carefully, not simply store."},
+      {"term":"public awareness","meaning":"nhận thức của cộng đồng","example":"The campaign aims to raise public awareness of air pollution.","note":"Raise awareness of a problem."},
+      {"term":"waste disposal","meaning":"việc xử lý chất thải","example":"Safe waste disposal is essential near rivers.","note":"Use disposal of waste when specifying the material."},
+      {"term":"energy-efficient","meaning":"tiết kiệm năng lượng","example":"Energy-efficient appliances can lower household electricity use.","note":"Use the adjective before a noun; energy efficiency is the noun form."}
+    ], "questions": []
+  },
+  {
+    "id": "ielts-cities", "kind": "vocabulary", "title": {"vi": "Đô thị & di chuyển", "en": "Cities & transport"}, "level": "B1–B2", "minutes": 10,
+    "goal": {"vi": "Diễn đạt vấn đề giao thông và nhà ở, kèm ví dụ cụ thể.", "en": "Discuss transport and housing problems with concrete examples."},
+    "rule": {"vi": "Gắn giải pháp với vấn đề: reliable public transport có thể giảm traffic congestion, nhưng không tự giải quyết affordable housing.", "en": "Match a solution to the problem: reliable public transport may reduce traffic congestion, but does not automatically provide affordable housing."},
+    "examples": ["A reliable bus service would make the outskirts more accessible."],
+    "words": [
+      {"term":"traffic congestion","meaning":"tình trạng ùn tắc giao thông","example":"Traffic congestion is particularly severe during the evening rush hour.","note":"Congestion is uncountable; avoid a traffic congestion."},
+      {"term":"affordable housing","meaning":"nhà ở có giá phù hợp khả năng chi trả","example":"The city needs more affordable housing near employment centres.","note":"Affordable describes price relative to people's income."},
+      {"term":"urban sprawl","meaning":"sự mở rộng đô thị tràn lan","example":"Urban sprawl has increased the distance between homes and workplaces.","note":"Sprawl is usually uncountable in this context."},
+      {"term":"pedestrian zone","meaning":"khu vực dành cho người đi bộ","example":"The old market became a pedestrian zone at weekends.","note":"A pedestrian is someone walking, not cycling."},
+      {"term":"commute","meaning":"đi lại thường xuyên giữa nhà và nơi làm việc","example":"I commute by train because parking near my office is expensive.","note":"Commute is a verb or a countable noun: a long commute."},
+      {"term":"rush hour","meaning":"giờ cao điểm","example":"Buses are often crowded during rush hour.","note":"During rush hour or in the rush hour are natural expressions."},
+      {"term":"public infrastructure","meaning":"cơ sở hạ tầng công cộng","example":"Investment in public infrastructure can improve access to essential services.","note":"Infrastructure is normally uncountable."},
+      {"term":"on the outskirts","meaning":"ở vùng ven thành phố","example":"My grandparents live on the outskirts of a small city.","note":"On the outskirts of, not in the outskirts of."}
+    ], "questions": []
+  },
+  {
+    "id": "ielts-technology", "kind": "vocabulary", "title": {"vi": "Công nghệ & đời sống số", "en": "Technology & digital life"}, "level": "B1–B2", "minutes": 10,
+    "goal": {"vi": "Nêu lợi ích và rủi ro của công nghệ mà không khẳng định tuyệt đối.", "en": "Explain benefits and risks of technology without absolute claims."},
+    "rule": {"vi": "Dùng can, may hoặc could khi nói về tác động có điều kiện. Chọn ví dụ thực tế thay vì dùng từ khó cho mọi câu.", "en": "Use can, may or could for conditional effects. Prefer concrete examples to unnecessarily complex vocabulary."},
+    "examples": ["Automation may save time, but workers still need opportunities to retrain."],
+    "words": [
+      {"term":"digital literacy","meaning":"khả năng sử dụng và đánh giá thông tin số","example":"Digital literacy helps users recognise misleading information online.","note":"Literacy includes judgement, not just operating a device."},
+      {"term":"data privacy","meaning":"quyền riêng tư đối với dữ liệu","example":"Data privacy matters when health records are stored online.","note":"Distinguish privacy from security: they overlap but are not identical."},
+      {"term":"bridge the gap","meaning":"thu hẹp khoảng cách","example":"Community computer classes can bridge the gap between different age groups.","note":"Bridge the gap between A and B."},
+      {"term":"reliable source","meaning":"nguồn thông tin đáng tin cậy","example":"Check whether a claim comes from a reliable source before sharing it.","note":"Reliable describes trustworthiness, not popularity."},
+      {"term":"screen time","meaning":"thời gian sử dụng màn hình","example":"I reduced my screen time by switching off non-essential notifications.","note":"Screen time is uncountable."},
+      {"term":"automation","meaning":"sự tự động hóa","example":"Automation allows the factory to handle repetitive tasks more quickly.","note":"Automate is the verb; automatic is an adjective."},
+      {"term":"remote access","meaning":"khả năng truy cập từ xa","example":"Remote access enables students to use the library database from home.","note":"Access to a resource, not access of a resource."},
+      {"term":"user-friendly","meaning":"dễ sử dụng","example":"The new booking system is user-friendly even for first-time visitors.","note":"Use a user-friendly interface; user begins with a consonant sound."}
+    ], "questions": []
+  },
+  {
+    "id": "ielts-health", "kind": "vocabulary", "title": {"vi": "Sức khỏe & thói quen", "en": "Health & habits"}, "level": "A2–B1", "minutes": 10,
+    "goal": {"vi": "Nói về lối sống bằng ngôn ngữ thận trọng, không biến ví dụ thành lời khuyên y khoa.", "en": "Discuss lifestyles cautiously without treating examples as medical advice."},
+    "rule": {"vi": "Nêu thói quen và ví dụ của bạn. Tránh khẳng định một thói quen chữa được mọi vấn đề sức khỏe.", "en": "Describe habits and personal examples. Avoid claiming that one habit cures every health problem."},
+    "examples": ["I try to maintain a balanced diet, although it is harder when I work late."],
+    "words": [
+      {"term":"balanced diet","meaning":"chế độ ăn cân bằng","example":"A balanced diet includes a variety of foods rather than a single food group.","note":"Use maintain or follow a balanced diet."},
+      {"term":"sedentary lifestyle","meaning":"lối sống ít vận động","example":"A desk job can lead to a sedentary lifestyle without regular breaks.","note":"Sedentary describes long periods of sitting."},
+      {"term":"mental well-being","meaning":"trạng thái tinh thần khỏe mạnh","example":"Time with friends can support mental well-being.","note":"Well-being can also be written wellbeing."},
+      {"term":"preventive care","meaning":"chăm sóc sức khỏe nhằm phòng ngừa","example":"Preventive care aims to identify risks before serious problems develop.","note":"Preventive, not just treatment after illness."},
+      {"term":"regular exercise","meaning":"hoạt động thể chất đều đặn","example":"She fits regular exercise into her week by walking to work.","note":"Exercise is uncountable when referring to general physical activity."},
+      {"term":"sleep routine","meaning":"thói quen giờ giấc ngủ","example":"A consistent sleep routine helps me feel more alert in class.","note":"A routine is a repeated pattern, not a single night's sleep."},
+      {"term":"access to healthcare","meaning":"khả năng tiếp cận dịch vụ y tế","example":"Rural communities may have limited access to healthcare.","note":"Access to, not access for, when naming the service."},
+      {"term":"cope with stress","meaning":"ứng phó với căng thẳng","example":"I cope with stress by taking short walks after work.","note":"Cope with a problem; avoid cope a problem."}
+    ], "questions": []
+  },
+  {
+    "id": "ielts-work", "kind": "vocabulary", "title": {"vi": "Công việc & thay đổi nghề nghiệp", "en": "Work & careers"}, "level": "B2–C1", "minutes": 10,
+    "goal": {"vi": "Giải thích lựa chọn nghề nghiệp và các đánh đổi trong công việc.", "en": "Explain career choices and trade-offs at work."},
+    "rule": {"vi": "Phân biệt ý kiến cá nhân và khái quát chung. Dùng một ví dụ để giải thích mỗi luận điểm.", "en": "Separate personal opinion from generalisations. Support each point with an example."},
+    "examples": ["Flexible working hours are valuable to me, but job security is equally important."],
+    "words": [
+      {"term":"job satisfaction","meaning":"sự hài lòng với công việc","example":"Meaningful tasks can contribute to job satisfaction.","note":"Satisfaction with a job; job satisfaction is uncountable."},
+      {"term":"work-life balance","meaning":"sự cân bằng giữa công việc và cuộc sống","example":"Flexible schedules may improve work-life balance.","note":"Maintain a work-life balance is a natural collocation."},
+      {"term":"transferable skills","meaning":"kỹ năng có thể áp dụng ở nhiều công việc","example":"Communication and problem-solving are transferable skills.","note":"Transferable refers to use across roles or contexts."},
+      {"term":"career progression","meaning":"sự phát triển trong sự nghiệp","example":"The company offers training to support career progression.","note":"Progression is usually uncountable."},
+      {"term":"job security","meaning":"mức độ ổn định và bảo đảm việc làm","example":"Some workers value job security more than a higher salary.","note":"Security here refers to continued employment, not physical safety."},
+      {"term":"flexible working hours","meaning":"giờ làm việc linh hoạt","example":"Flexible working hours allow staff to start earlier or finish later.","note":"Hours is plural in this phrase."},
+      {"term":"skills shortage","meaning":"tình trạng thiếu nhân lực có kỹ năng","example":"Local employers report a skills shortage in technical roles.","note":"A shortage of skilled workers is an alternative expression."},
+      {"term":"professional development","meaning":"hoạt động nâng cao năng lực nghề nghiệp","example":"The hospital provides time for professional development.","note":"Development is uncountable when describing this process."}
+    ], "questions": []
+  },
+  {
+    "id":"ielts-tense", "kind":"grammar", "title":{"vi":"Thói quen và thay đổi đang diễn ra","en":"Habits & changes in progress"}, "level":"A2–B1", "minutes":8,
+    "goal":{"vi":"Chọn hiện tại đơn hoặc hiện tại tiếp diễn theo ngữ cảnh.","en":"Choose present simple or present continuous from context."},
+    "rule":{"vi":"Hiện tại đơn dùng cho thói quen và sự thật chung. Hiện tại tiếp diễn dùng cho tình huống tạm thời hoặc thay đổi đang diễn ra. Động từ trạng thái như know thường không dùng dạng tiếp diễn.","en":"Use present simple for routines and general truths. Use present continuous for temporary situations or ongoing changes. Stative verbs such as know usually do not take a continuous form."},
+    "examples":["I usually cycle to work, but this week I am taking the bus.","The number of online courses is increasing."], "words":[],
+    "questions":[
+      {"id":"tense-1","stem":"I usually ___ at the library after class.","options":["study","am studying","studied","have studying"],"correct":0,"explanation":{"vi":"Usually mô tả thói quen, nên dùng hiện tại đơn: study.","en":"Usually signals a routine, so use the present simple: study."}},
+      {"id":"tense-2","stem":"This month, our city ___ a new cycle lane.","options":["build","is building","has build","building"],"correct":1,"explanation":{"vi":"This month diễn tả công việc tạm thời đang diễn ra; chủ ngữ số ít dùng is building.","en":"This month describes a temporary ongoing project; a singular subject takes is building."}},
+      {"id":"tense-3","stem":"More people ___ from home at the moment.","options":["works","working","are working","is working"],"correct":2,"explanation":{"vi":"At the moment nhấn mạnh tình huống hiện tại; people là số nhiều nên dùng are working.","en":"At the moment signals a current situation; people is plural, so use are working."}},
+      {"id":"tense-4","stem":"I ___ what you mean.","options":["am knowing","knowing","knows","know"],"correct":3,"explanation":{"vi":"Know là động từ trạng thái và I đi với know, không phải knows.","en":"Know is stative, and I takes know rather than knows."}}
+    ]
+  },
+  {
+    "id":"ielts-quantifiers", "kind":"grammar", "title":{"vi":"Danh từ đếm được và lượng từ","en":"Countability & quantifiers"}, "level":"A2–B1", "minutes":8,
+    "goal":{"vi":"Tránh lỗi informations, advices và chọn đúng much/many.","en":"Avoid informations and advices, and choose much or many correctly."},
+    "rule":{"vi":"Information, advice, research và traffic thường không đếm được. Many/fewer đi với danh từ đếm được số nhiều; much/less đi với danh từ không đếm được. A few nghĩa là có một ít; few nhấn mạnh sự ít ỏi.","en":"Information, advice, research and traffic are usually uncountable. Use many/fewer with plural countable nouns and much/less with uncountable nouns. A few means some; few stresses scarcity."},
+    "examples":["The report contains useful information.","There are fewer cars, but there is still too much traffic."],"words":[],
+    "questions":[
+      {"id":"count-1","stem":"The website provides useful ___ for new students.","options":["informations","information","an information","many information"],"correct":1,"explanation":{"vi":"Information không đếm được, không thêm s và không dùng an.","en":"Information is uncountable: no plural s and no an."}},
+      {"id":"count-2","stem":"The new bus service means there are ___ cars on this road.","options":["less","much","fewer","a little"],"correct":2,"explanation":{"vi":"Cars là danh từ đếm được số nhiều nên dùng fewer.","en":"Cars is a plural countable noun, so use fewer."}},
+      {"id":"count-3","stem":"We do not have ___ time before the presentation.","options":["many","a few","several","much"],"correct":3,"explanation":{"vi":"Time chỉ thời lượng là danh từ không đếm được; much phù hợp trong câu phủ định.","en":"Time as duration is uncountable; much is natural in a negative sentence."}},
+      {"id":"count-4","stem":"Could you give me ___ about choosing a course?","options":["some advice","an advice","a few advices","many advice"],"correct":0,"explanation":{"vi":"Advice không đếm được. Có thể dùng some advice hoặc a piece of advice.","en":"Advice is uncountable. Say some advice or a piece of advice."}}
+    ]
+  },
+  {
+    "id":"ielts-comparison", "kind":"grammar", "title":{"vi":"So sánh số liệu và xu hướng","en":"Comparisons & trends"}, "level":"B1–B2", "minutes":8,
+    "goal":{"vi":"So sánh chính xác và mô tả thay đổi, hữu ích cho Academic Writing Task 1.","en":"Make accurate comparisons and describe change, useful for Academic Writing Task 1."},
+    "rule":{"vi":"Dùng higher/lower cho số liệu, more/fewer cho số lượng. Increase by là mức tăng; increase to là giá trị cuối. Không suy ra nguyên nhân từ biểu đồ nếu đề không cung cấp.","en":"Use higher/lower for figures and more/fewer for quantities. Increase by names the amount of change; increase to names the final value. Do not infer causes that the chart does not provide."},
+    "examples":["Attendance rose from 80 to 100, an increase of 20.","The figure for cycling was twice as high as that for walking."],"words":[],
+    "questions":[
+      {"id":"compare-1","stem":"The total rose from 40 to 60. It increased ___ 20.","options":["to","at","by","of"],"correct":2,"explanation":{"vi":"By chỉ mức tăng: 60 − 40 = 20. To 60 mới là giá trị cuối.","en":"By gives the change: 60 minus 40 is 20. To 60 would give the final value."}},
+      {"id":"compare-2","stem":"Bus use reached 30%, while car use was 60%. Car use was ___ bus use.","options":["twice higher as","two times as","twice than","twice as high as"],"correct":3,"explanation":{"vi":"Cấu trúc đúng: twice as + tính từ + as.","en":"Use twice as + adjective + as."}},
+      {"id":"compare-3","stem":"There were ___ visitors in May than in April: 90 compared with 120.","options":["fewer","less","much","most"],"correct":0,"explanation":{"vi":"Visitors đếm được và 90 ít hơn 120 nên dùng fewer.","en":"Visitors is countable, and 90 is lower than 120, so use fewer."}},
+      {"id":"compare-4","stem":"Sales climbed steadily ___ 500 units by June.","options":["by","to","with","for"],"correct":1,"explanation":{"vi":"500 units là giá trị đạt tới, nên dùng to.","en":"500 units is the final value reached, so use to."}}
+    ]
+  },
+  {
+    "id":"ielts-concession", "kind":"grammar", "title":{"vi":"Nối ý tương phản và nhượng bộ","en":"Contrast & concession"}, "level":"B1–B2", "minutes":8,
+    "goal":{"vi":"Dùng although, despite và however để lập luận rõ ràng.","en":"Use although, despite and however to connect arguments clearly."},
+    "rule":{"vi":"Although + mệnh đề. Despite + danh từ hoặc V-ing. However thường nối hai câu độc lập; không nối bằng một dấu phẩy đơn lẻ. Tránh although ... but trong cùng cấu trúc.","en":"Although takes a clause. Despite takes a noun or an -ing form. However often connects independent sentences; do not join them with a comma alone. Avoid although ... but in the same construction."},
+    "examples":["Although online courses are convenient, some learners prefer classrooms.","Despite the cost, the council approved the project.","The project is expensive. However, it may benefit local residents."],"words":[],
+    "questions":[
+      {"id":"contrast-1","stem":"___ the service is cheap, it is not always reliable.","options":["Despite","Because of","In spite","Although"],"correct":3,"explanation":{"vi":"Sau chỗ trống là mệnh đề đầy đủ the service is cheap, nên dùng Although.","en":"The service is cheap is a complete clause, so use Although."}},
+      {"id":"contrast-2","stem":"___ the heavy rain, the event went ahead.","options":["Despite","Although","Even though","However"],"correct":0,"explanation":{"vi":"The heavy rain là cụm danh từ, dùng Despite.","en":"The heavy rain is a noun phrase, so use Despite."}},
+      {"id":"contrast-3","stem":"Choose the correctly punctuated sentence.","options":["The plan is costly, however it may help.","The plan is costly. However, it may help.","Although the plan is costly, but it may help.","Despite the plan is costly, it may help."],"correct":1,"explanation":{"vi":"However nối hai câu độc lập ở đây cần dấu chấm trước và dấu phẩy sau.","en":"Here, however connects independent sentences with a full stop before it and a comma after it."}},
+      {"id":"contrast-4","stem":"Despite ___ late, she completed the assignment.","options":["she started","start","starting","she was start"],"correct":2,"explanation":{"vi":"Sau despite có thể dùng V-ing: despite starting late.","en":"Despite can take an -ing form: despite starting late."}}
+    ]
+  },
+  {
+    "id":"ielts-conditionals", "kind":"grammar", "title":{"vi":"Điều kiện thực tế và giả định","en":"Real & hypothetical conditions"}, "level":"B1–B2", "minutes":8,
+    "goal":{"vi":"Phân biệt đề xuất có khả năng xảy ra và tình huống giả định.","en":"Distinguish realistic possibilities from hypothetical situations."},
+    "rule":{"vi":"Điều kiện loại 1: if + hiện tại đơn, will/can/may + động từ. Loại 2: if + quá khứ đơn, would/could + động từ, diễn tả giả định hiện tại hoặc tương lai. Không đặt will ngay sau if trong mẫu loại 1 thông thường.","en":"First conditional: if + present simple, will/can/may + base verb. Second conditional: if + past simple, would/could + base verb, for a hypothetical present or future. Do not normally use will directly after if in a standard first conditional."},
+    "examples":["If the city improves bus services, more people may leave their cars at home.","If I lived closer to work, I would walk every day."],"words":[],
+    "questions":[
+      {"id":"if-1","stem":"If the library ___ later, I will study there after work.","options":["stays open","will stay open","would stay open","staying open"],"correct":0,"explanation":{"vi":"Điều kiện có thể xảy ra: if + hiện tại đơn, mệnh đề chính will + động từ.","en":"For a realistic possibility, use present simple after if and will in the main clause."}},
+      {"id":"if-2","stem":"If I had more free time, I ___ a language course.","options":["take","would take","will taking","took"],"correct":1,"explanation":{"vi":"Had nêu giả định hiện tại; kết quả dùng would take.","en":"Had introduces a present hypothetical situation; use would take for the result."}},
+      {"id":"if-3","stem":"If more residents cycled, air quality ___ improve.","options":["has","is","could","was"],"correct":2,"explanation":{"vi":"Cycled đi với giả định; could improve diễn tả kết quả có thể có, không cam kết chắc chắn.","en":"Cycled is hypothetical; could improve expresses a possible, not guaranteed, result."}},
+      {"id":"if-4","stem":"Choose the standard first conditional.","options":["If it will rain, we stay home.","If it rains, we would stayed home.","If it rained, we will staying home.","If it rains, we will stay home."],"correct":3,"explanation":{"vi":"Mẫu chuẩn: If + hiện tại đơn, will + động từ nguyên mẫu.","en":"The standard pattern is if + present simple, will + base verb."}}
+    ]
+  },
+  {
+    "id":"ielts-hedging", "kind":"grammar", "title":{"vi":"Diễn đạt thận trọng trong lập luận","en":"Cautious claims & hedging"}, "level":"B2–C1", "minutes":8,
+    "goal":{"vi":"Điều chỉnh mức độ chắc chắn để lập luận không quá đà.","en":"Adjust certainty so that an argument does not overstate its evidence."},
+    "rule":{"vi":"May/might/could diễn tả khả năng; tend to mô tả xu hướng, không phải quy luật tuyệt đối. Sau modal dùng động từ nguyên mẫu. Dùng phạm vi some/many/in certain contexts khi bằng chứng không đủ để nói all/always.","en":"May/might/could express possibility; tend to describes a tendency rather than an absolute rule. Follow a modal with the base verb. Use scope such as some/many/in certain contexts when evidence does not support all/always."},
+    "examples":["Flexible schedules may help some employees manage childcare.","People tend to choose convenient transport, although cost also matters."],"words":[],
+    "questions":[
+      {"id":"hedge-1","stem":"Which claim is cautious rather than absolute?","options":["Technology always improves learning.","Every student learns better online.","Technology may support learning in some contexts.","Online learning never creates difficulties."],"correct":2,"explanation":{"vi":"May và in some contexts giới hạn mức chắc chắn và phạm vi khẳng định.","en":"May and in some contexts limit both certainty and scope."}},
+      {"id":"hedge-2","stem":"Flexible hours might ___ staff retention.","options":["improves","improving","improved","improve"],"correct":3,"explanation":{"vi":"Sau modal might dùng động từ nguyên mẫu improve.","en":"Use the base verb improve after the modal might."}},
+      {"id":"hedge-3","stem":"People tend ___ familiar products when information is limited.","options":["to choose","choosing","choose","to choosing"],"correct":0,"explanation":{"vi":"Cấu trúc: tend to + động từ nguyên mẫu.","en":"The pattern is tend to + base verb."}},
+      {"id":"hedge-4","stem":"A small survey found a preference for buses. Which summary avoids overgeneralising?","options":["Everyone prefers buses.","Some respondents preferred buses.","Buses are always the best option.","No one wants to drive."],"correct":1,"explanation":{"vi":"Some respondents giới hạn kết luận trong nhóm khảo sát thay vì suy ra tất cả mọi người.","en":"Some respondents limits the claim to the surveyed group rather than everyone."}}
+    ]
+  }
+]
